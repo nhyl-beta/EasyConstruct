@@ -7,8 +7,6 @@ name: Live smoke test
 # Until they are set the run is skipped. GitHub emails the repository owner when a run fails, and
 # disables schedules after 60 days without repository activity.
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
